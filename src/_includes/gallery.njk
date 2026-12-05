@@ -8,7 +8,7 @@ layout: base.njk
     <h1>{{ g.title }}</h1>
     <div class="standfirst">
       <p>{{ g.standfirst }}</p>
-      <p class="g-meta">{{ g.plates | plateCount }} photographs · <a href="#index">Index</a>{% if g.slug == "hockey" %} · <a href="#assignments">Contact for assignments</a>{% endif %}</p>
+      <p class="g-meta">{{ g.plates | plateCount }} photographs · <a href="#index">Index</a></p>
     </div>
   </header>
 
@@ -38,9 +38,5 @@ layout: base.njk
     </ol>
   </section>
 
-  {%- if g.slug == "hockey" %}
-  {% include "assignments.njk" %}
-  {%- else %}
   <p class="wrap next">{% if g.slug == "street" %}Next: <a href="/elsewhere/">Elsewhere</a>, aviation, birds and the coast.{% endif %}</p>
-  {%- endif %}
 </div>

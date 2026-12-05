@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="{{ 'dark' if night else 'light' }}">
   {%- set pageTitle = (title + " · " + site.name) if title else (site.name + ", " + site.role) %}
   {%- set pageDesc = description or site.description %}
   <title>{{ pageTitle }}</title>
@@ -23,9 +23,16 @@
   <meta name="twitter:card" content="summary_large_image">
   {%- endif %}
 
+  {%- if night %}
+  <link rel="preload" href="/fonts/archivo-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+  {%- else %}
   <link rel="preload" href="/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  {%- endif %}
   <link rel="stylesheet" href="/css/site.css">
+  {%- if night %}
+  <link rel="stylesheet" href="/css/hockey.css">
+  {%- endif %}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
   {%- if page.url == "/" %}
@@ -39,11 +46,11 @@
 
   <header class="site-header">
     <div class="wrap grid">
-      <a class="wordmark" href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.name }}<span>{{ site.role }}</span></a>
+      <a class="wordmark" href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.name }}{% if not night %}<span>{{ site.role }}</span>{% endif %}</a>
       <nav class="nav" aria-label="Main">
         <ul>
         {%- for item in site.nav %}
-          <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          <li{% if item.url == "/contact/" %} class="nav-contact"{% endif %}><a href="{{ '#assignments' if (night and item.url == '/contact/') else item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
         {%- endfor %}
         </ul>
       </nav>
@@ -58,7 +65,13 @@
     <div class="wrap grid">
       <p class="f-id">{{ site.name }}, photographer. {{ site.location }}.</p>
       <ul class="f-links">
+        {%- if night %}
+        <li class="f-nav"><a href="/street/">Street</a></li>
+        <li class="f-nav"><a href="/about/">About</a></li>
+        {%- endif %}
+        {%- if not night %}
         <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        {%- endif %}
         <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
         <li><a href="/elsewhere/">Elsewhere</a></li>
       </ul>

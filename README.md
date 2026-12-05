@@ -9,7 +9,7 @@ GitHub Actions on every push to `main`. No server, no database, no scheduled job
 | Page | What |
 |---|---|
 | `/` | Opening hockey photograph, a one-line introduction, previews of Hockey, Street and Elsewhere, and the assignment contact |
-| `/hockey/` | The main portfolio: 12 photographs, hand-sequenced, with datelined captions |
+| `/hockey/` | The main portfolio: 11 photographs, hand-sequenced, in its own dark single-column layout for editors and media-relations staff |
 | `/street/` | Street and travel together: 13 photographs, slower pacing, place and date only |
 | `/elsewhere/` | Aviation, birds and the coast. Linked from home and the footer, not the main navigation |
 | `/about/`, `/contact/` | Short biography with a facts list, and the email address |
@@ -46,6 +46,11 @@ old site, with its README, ROADMAP, architecture review and build prompts.
    `wide` takes `side: left` or `side: right`. `upright` takes `side: center` or
    `side: right`. A `pair` has `photos:` with two `file`/`alt` entries and one caption.
    The comment at the top of `hockey.yml` explains each row type.
+
+   **Hockey is different.** Edit `src/_data/galleries/hockey.yml`; to reorder, move a whole
+   block. Rows are `lead` (first only) `| full | medium | upright | pair`, captions are
+   optional, and there are no datelines. The comment at the top of the file explains it.
+   The layout is `src/_includes/hockey.njk` and `src/css/hockey.css`.
 4. **Commit and push to `main`.** The site updates in about two minutes.
 
 The build stops with an error if a photo has no alt text, if a file is missing, or if a

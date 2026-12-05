@@ -24,6 +24,9 @@ Node 20+. No client-side framework; the only script is `src/js/copy.js`.
 - Photographs are never cropped, rounded, bordered, shadowed or overlaid with text.
   No image taller than the viewport. No all-caps text, icons, cards, lightbox or scroll animation.
 
+`/hockey/` is the exception (`src/_includes/hockey.njk`, `src/css/hockey.css`): dark ground,
+Archivo semibold for the name and H1, system sans for utility text. The photo rules still apply.
+
 ## History
 
 The previous R2/catalog site and its docs were removed; commit `8869580` is its last version. Never use

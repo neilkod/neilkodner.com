@@ -24,6 +24,7 @@ The Dateline design is built and live at [neilkodner.com](https://neilkodner.com
 | Fonts under 130 KB total | 167 KB total, almost all of it Newsreader (variable, two axes). |
 | A domain email such as neil@neilkodner.com | Not set up. The site uses the existing Gmail address. |
 | Old docs and build prompts moved to `docs/archive/` | Removed from the repo. Commit `8869580` holds the last version of the old site and its docs. |
+| One "Dateline" look across all pages | `/hockey/` has its own dark, single-column layout for editors and media-relations staff (December 2026). |
 | Update Catalog workflow deleted | Deleted, along with every script and file it maintained. Its four R2 secrets are still in the repo settings. |
 
 ### Still to do
