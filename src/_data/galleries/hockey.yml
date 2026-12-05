@@ -8,6 +8,7 @@
 #          upright vertical
 #          pair    two photos from one moment: side by side on desktop,
 #                  stacked in the order listed on phones, one caption
+#                  (or a caption: on each photo instead)
 # id:      keeps old links such as /hockey/#4 working. Never renumber; give a
 #          new block an unused number, or leave id out.
 # caption: optional, facts only (matchup, venue, date). Omit what is unverified.
@@ -17,11 +18,12 @@
 # Dates come from the original files' capture dates.
 #
 # Not in the sequence: hockey/dscf0958.jpg (upper-deck view of SAP Center,
-# December 2024). The file is kept and the homepage still uses it.
+# December 2024). The file is kept but no page uses it.
 
 title: Hockey
 slug: hockey
 location: San Jose, California
+assignments: Hockey assignments   # heading of the closing contact block (#assignments)
 
 plates:
   - row: lead

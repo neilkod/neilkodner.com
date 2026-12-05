@@ -1,42 +1,48 @@
 ---
 layout: base.njk
 ---
+{#- Hockey and Street. Order, captions, anchors and alt text: src/_data/galleries/<gallery>.yml. #}
 {%- set g = galleries[gallery] %}
-{%- set plates = g.plates | numberPlates %}
-<div class="gallery gallery--{{ g.slug }} mobile-{{ g.mobile }}">
-  <header class="wrap grid g-head">
+{%- set sizes = {
+  lead: "(min-width: 700px) and (min-height: 560px) min(1200px, 91vw, calc((100vh - 196px) * 1.5)), (min-width: 700px) 91vw, calc(100vw - 32px)",
+  full: "(min-width: 1320px) 1200px, (min-width: 700px) 91vw, calc(100vw - 32px)",
+  wide: "(min-width: 1320px) 1200px, (min-width: 700px) 91vw, calc(100vw - 32px)",
+  medium: "(min-width: 960px) 880px, (min-width: 700px) 91vw, calc(100vw - 32px)",
+  coda: "(min-width: 960px) 880px, (min-width: 700px) 91vw, calc(100vw - 32px)",
+  upright: "(min-width: 700px) 520px, calc(100vw - 32px)",
+  pair: "(min-width: 1320px) 600px, (min-width: 700px) 46vw, calc(100vw - 32px)"
+} %}
+<div class="pg">
+  <header class="pg-head">
     <h1>{{ g.title }}</h1>
-    <div class="standfirst">
-      <p>{{ g.standfirst }}</p>
-      <p class="g-meta">{{ g.plates | plateCount }} photographs · <a href="#index">Index</a></p>
-    </div>
+    {%- if g.location %}
+    <p>{{ g.location }}</p>
+    {%- endif %}
   </header>
 
-  <div class="wrap plates">
-  {%- asyncEach p in plates %}
-    <figure class="plate row-{{ p.row }} side-{{ p.side or 'none' }}" id="{{ p.anchor }}" style="--r:{{ p.r }}">
-      {%- if p.row == "pair" %}
-      <div class="plate-img pair">
-        {%- asyncEach ph in p.photos %}{% pairPhoto ph.file, ph.alt, ph.share %}{% endeach %}
-      </div>
-      {%- else %}
-      <div class="plate-img">{% photo p.photos[0].file, p.photos[0].alt, p.row, (p.anchor == "1") %}</div>
-      {%- endif %}
-      <figcaption class="cap"><span class="pn">{{ p.num }}</span> {% if p.caption %}<span class="ct">{{ p.caption }}</span> {% endif %}<b class="dl">{{ p.dateline }}</b></figcaption>
-    </figure>
-  {%- endeach %}
-  </div>
-
-  <section class="wrap index" id="index" aria-labelledby="index-h">
-    <h2 id="index-h" class="index-h">Index</h2>
-    <ol class="index-list">
-    {%- asyncEach p in plates %}
+  {%- asyncEach p in g.plates %}
+  <figure class="plate plate-{{ p.row }}"{% if p.id %} id="{{ p.id }}"{% endif %}>
+    {%- if p.row == "pair" %}
+    <div class="frames">
       {%- asyncEach ph in p.photos %}
-      <li><a href="#{{ p.anchor }}" style="--r:{{ ph.r }}">{% thumb ph.file, ph.alt %}<span class="pn">{{ p.num }}</span></a></li>
+      {%- if ph.caption %}
+      <figure class="frame"{% if ph.id %} id="{{ ph.id }}"{% endif %} style="--r:{{ ph.file | ratio }}">{% photo ph.file, ph.alt, sizes.pair %}<figcaption>{{ ph.caption }}</figcaption></figure>
+      {%- else %}{% photo ph.file, ph.alt, sizes.pair %}{% endif %}
       {%- endeach %}
-    {%- endeach %}
-    </ol>
-  </section>
+    </div>
+    {%- else %}
+    {% photo p.file, p.alt, sizes[p.row], loop.first %}
+    {%- endif %}
+    {%- if p.caption %}
+    <figcaption>{{ p.caption }}</figcaption>
+    {%- endif %}
+  </figure>
+  {%- endeach %}
 
-  <p class="wrap next">{% if g.slug == "street" %}Next: <a href="/elsewhere/">Elsewhere</a>, aviation, birds and the coast.{% endif %}</p>
+  {%- if g.assignments %}
+  <section class="close" id="assignments" aria-labelledby="assign-h">
+    <h2 id="assign-h">{{ g.assignments }}</h2>
+    <p class="mail-line"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </section>
+  {%- endif %}
 </div>

@@ -1,36 +1,50 @@
-# Elsewhere: aviation, birds, the coast. Shown as justified rows,
-# so `row` is ignored here. Order still matters.
+# Elsewhere: aviation, birds, the coast. Shown as justified rows; order matters.
+# id:      keeps old links such as /elsewhere/#4 working. Never renumber.
+# caption: optional, the subject or place. Leave it out when it adds nothing.
+# date:    capture date from the original file. Not shown on the site.
+# alt:     describes the picture. Required, never shown.
 
 title: Elsewhere
-slug: elsewhere
 standfirst: Aviation, birds and the California coast.
-mobile: inset
 
 plates:
-  - file: elsewhere/dsc01346.jpg
+  - id: 1
+    file: elsewhere/dsc01346.jpg
     alt: Four USAF Thunderbirds F-16s fly in tight diamond formation, trailing smoke.
-    dateline: USAF Thunderbirds. June 2025.
-  - file: elsewhere/dsc00933.jpg
+    caption: USAF Thunderbirds.
+    date: June 2025
+  - id: 2
+    file: elsewhere/dsc00933.jpg
     alt: Two pilots in an open-canopy jet give a wave before taxiing.
-    dateline: June 2025.
-  - file: elsewhere/dsc01583.jpg
+    date: June 2025
+  - id: 3
+    file: elsewhere/dsc01583.jpg
     alt: Five Thunderbirds jets climb in formation against a blue sky, smoke trails behind them.
-    dateline: USAF Thunderbirds. June 2025.
-  - file: elsewhere/dsc08111.jpg
+    caption: USAF Thunderbirds.
+    date: June 2025
+  - id: 4
+    file: elsewhere/dsc08111.jpg
     alt: A double-crested cormorant spreads its wings to dry on a branch over brown water.
-    dateline: Cormorant. February 2026.
-  - file: elsewhere/dsc08948.jpg
+    caption: Cormorant.
+    date: February 2026
+  - id: 5
+    file: elsewhere/dsc08948.jpg
     alt: A duck on a concrete ledge shakes water from its bill, droplets in the air.
-    dateline: February 2026.
-  - file: elsewhere/dsc09360.jpg
+    date: February 2026
+  - id: 6
+    file: elsewhere/dsc09360.jpg
     alt: The Golden Gate Bridge seen through a chain-link fence hung with padlocks at dusk.
-    dateline: Golden Gate Bridge, San Francisco. March 2026.
-  - file: elsewhere/l1000106.jpg
+    caption: Golden Gate Bridge, San Francisco.
+    date: March 2026
+  - id: 7
+    file: elsewhere/l1000106.jpg
     alt: Sea foam on wet sand catches the last of the sunset light.
-    dateline: December 2025.
-  - file: elsewhere/l1000347.jpg
+    date: December 2025
+  - id: 8
+    file: elsewhere/l1000347.jpg
     alt: The pilings of a pier silhouetted against an orange sunset, reflected on wet sand.
-    dateline: December 2025.
-  - file: elsewhere/dji_20260427193101_0006_d.jpg
+    date: December 2025
+  - id: 9
+    file: elsewhere/dji_20260427193101_0006_d.jpg
     alt: Two tennis courts seen from directly above, blue and green among trees.
-    dateline: April 2026.
+    date: April 2026

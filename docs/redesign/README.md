@@ -20,16 +20,15 @@ The Dateline design is built and live at [neilkodner.com](https://neilkodner.com
 | Captions with example dates ("January 2026") | Dates are the real capture dates read from the original files. Venues appear only where they are visible in the frame. Anything unknown is a `confirm:` note in the gallery file. |
 | Street lists London as unconfirmed | Confirmed from the "Old Street" sign in L1002033 (Northern line). |
 | Final photos as 3000 px Lightroom exports | Launch photos are the 2000 px copies from the old R2 bucket, used as placeholders. |
-| About with a portrait and a sentence on hockey background | No portrait yet. The hockey background sentence is a TODO in `src/about.njk`. |
+| About with a portrait and a sentence on hockey background | No portrait. About is a short first-person introduction plus Palomino. |
 | Fonts under 130 KB total | 167 KB total, almost all of it Newsreader (variable, two axes). |
 | A domain email such as neil@neilkodner.com | Not set up. The site uses the existing Gmail address. |
 | Old docs and build prompts moved to `docs/archive/` | Removed from the repo. Commit `8869580` holds the last version of the old site and its docs. |
-| One "Dateline" look across all pages | `/hockey/` has its own dark, single-column layout for editors and media-relations staff (December 2026). |
+| One "Dateline" look across all pages | Replaced in December 2026: `/hockey/` got a dark, single-column layout for editors and media-relations staff, and every page then moved to it. Newsreader and Schibsted Grotesk were removed. |
 | Update Catalog workflow deleted | Deleted, along with every script and file it maintained. Its four R2 secrets are still in the repo settings. |
 
 ### Still to do
 
 - Replace placeholder photos with final Lightroom exports.
 - Resolve the `confirm:` notes in `src/_data/galleries/*.yml` (mainly venues and opponents).
-- Add the hockey background sentence to About.
 - Delete the R2 bucket and its four repository secrets once it is no longer needed as a backup.
