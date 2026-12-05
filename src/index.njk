@@ -13,12 +13,11 @@ bodyClass: page-home
     <p class="h-avail">Available for editorial and team assignments.</p>
   </header>
 
-  <figure class="h-lead" style="--r:{{ 'hockey/dsc04395.jpg' | ratio }}">
-    {% photo "hockey/dsc04395.jpg", "A San Jose State player in blue and gold shoots. The puck is in the air, heading for the Santa Clara goaltender in the foreground.", "(min-width: 700px) and (min-height: 560px) min(1200px, 91vw, calc((100vh - 220px) * 1.5)), (min-width: 700px) 91vw, calc(100vw - 32px)", true %}
-    <div class="lead-foot">
-      <figcaption>San Jose State vs. Santa Clara. San Jose, January 2026.</figcaption>
-      <p class="go"><a href="/hockey/">View hockey portfolio</a> <span>College and NHL games in San Jose, 2024 to 2026.</span></p>
-    </div>
+  {#- Hero: the Sharks frame (/hockey/#11), so Home and Hockey open on different photos. #}
+  <figure class="h-lead" style="--r:{{ 'hockey/dscf0880.jpg' | ratio }}">
+    {% photo "hockey/dscf0880.jpg", "A Sharks player in teal skates past the boards with his arm raised as the crowd behind the glass stands and cheers.", "(min-width: 700px) and (min-height: 560px) min(1200px, 91vw, calc((100vh - 210px) * 1.5)), (min-width: 700px) 91vw, calc(100vw - 32px)", true %}
+    <p class="go go-lead"><a href="/hockey/">View hockey portfolio</a></p>
+    <figcaption>SAP Center, San Jose · November 2024</figcaption>
   </figure>
 
   <section class="h-street" aria-labelledby="h-street">
