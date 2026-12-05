@@ -1,34 +1,16 @@
 ---
 layout: base.njk
 title: About
-description: Neil Kodner is a photographer in Los Gatos, California. Hockey is a major part of his photography, along with cities and the people in them. He also builds Palomino, a RAW culling app for the Mac.
+description: Neil Kodner is a photographer based in Los Gatos, California. He photographs hockey in San Jose and street life in the cities he visits, and is available for editorial and team assignments.
 permalink: /about/
 bodyClass: page-about
 ---
-{#- TODO (Neil): add one or two sentences about your background in hockey after "Hockey is a major part of my photography.",
-    and an optional portrait (4:5) at src/photos/about/portrait.jpg. -#}
-<div class="wrap grid about">
-  <div class="about-side">
-    <h1>About</h1>
-  </div>
-  <div class="about-body">
-    <p>I’m Neil Kodner, a photographer based in Los Gatos, California.</p>
-    <p>Hockey is a major part of my photography. Away from the rink, I photograph cities and the people in them.</p>
-    <p>I’m looking for editorial assignments and team or league media work, in hockey above all.</p>
+<div class="pg">
+  <div class="text">
+    <header class="pg-head"><h1>About</h1></header>
+    <p class="intro">I’m Neil Kodner, a photographer based in Los Gatos, California. I photograph hockey in San Jose and street life in the cities I visit. I’m available for editorial and team assignments.</p>
+    <p class="contact-cta">Contact for assignments: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
 
-    <section class="about-more" aria-labelledby="building">
-      <h2 id="building">Building for photographers</h2>
-      <p>I photograph hockey and other fast action, often shooting long bursts with my Sony Alpha 1 II. A game can leave me with a couple thousand frames to sort through. I wanted a faster way to review them, so I built a Mac app for my own use. That became Palomino.</p>
-      <p>It reads the JPEG preview already embedded in each RAW file, so there’s virtually no wait between frames. I can rate and reject photos from the keyboard, then bring the keepers into Lightroom. It doesn’t make the choices for me. It just makes reviewing every frame fast enough that I can still do it myself.</p>
-      <p>Palomino runs locally on the Mac, costs a one-time fee, and has no subscription. Other photographers are using it too. You can find it at <a href="https://palomino-app.com">palomino-app.com</a>.</p>
-    </section>
-
-    <dl class="facts">
-      <dt>Based</dt><dd>{{ site.location }}. San Francisco Bay Area.</dd>
-      <dt>Photographs</dt><dd><a href="/hockey/">Hockey</a>, <a href="/street/">street</a>, <a href="/elsewhere/">aviation and wildlife</a>.</dd>
-      <dt>Available for</dt><dd>Editorial assignments, team and league media work.</dd>
-      <dt>Equipment</dt><dd>Sony Alpha 1 II, with an Alpha 7R IV as a second body. Ricoh GR IIIx.</dd>
-      <dt>Contact</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
-    </dl>
+    <p class="aside">A hockey game can leave me with a couple thousand frames to sort through. I wanted a faster way to review them, so I built a Mac app for my own use, and it became Palomino. It doesn’t make the choices for me. It makes reviewing every frame fast enough that I can still make my own selects. Details are at <a href="https://palomino-app.com">palomino-app.com</a>.</p>
   </div>
 </div>

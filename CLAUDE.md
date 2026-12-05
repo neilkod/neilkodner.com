@@ -6,7 +6,7 @@ Photography portfolio. Eleventy 3 static site, deployed to GitHub Pages by
 ## Development
 
 `npm install`, then `npm start` (dev server on :8080) or `npm run build` (output in `_site/`).
-Node 20+. No client-side framework; the only script is `src/js/copy.js`.
+Node 20+. No client-side JavaScript.
 
 ## Content
 
@@ -14,18 +14,23 @@ Node 20+. No client-side framework; the only script is `src/js/copy.js`.
 - Order, captions, alt text: `src/_data/galleries/<gallery>.yml`. `confirm:` keys are notes
   for Neil and are never rendered.
 - Homepage photo choices are hard-coded in `src/index.njk`.
+- Hockey and Street share `src/_includes/gallery.njk`; Elsewhere is `src/elsewhere.njk`.
 - Never invent captions, credits, clients, dates or biography. Capture dates come from the
   photo files. Anything unknown stays out or goes in a `confirm:` note.
 
-## Design rules (see docs/redesign/index.html)
+## Design rules
 
-- Two typefaces only: Newsreader (voice) and Schibsted Grotesk (captions, nav). Self-hosted in `src/fonts/`.
-- Colours are the tokens at the top of `src/css/site.css`. One accent (Blueline), interactive states only.
+- One look on every page (taken from the December 2026 /hockey/ redesign): ground `#101820`,
+  text `#F3F6F7`. Archivo 600 (self-hosted, `src/fonts/`) for the name and headings only;
+  system sans for navigation, body and captions. Tokens are at the top of `src/css/site.css`,
+  the only stylesheet.
+- The interface is typography, underlined text links, spacing and the occasional 1px rule.
+  No accent colour, all-caps text, icons, cards, lightbox or scroll animation.
 - Photographs are never cropped, rounded, bordered, shadowed or overlaid with text.
-  No image taller than the viewport. No all-caps text, icons, cards, lightbox or scroll animation.
-
-`/hockey/` is the exception (`src/_includes/hockey.njk`, `src/css/hockey.css`): dark ground,
-Archivo semibold for the name and H1, system sans for utility text. The photo rules still apply.
+  No image taller than the viewport. Only the first photo on a page loads eagerly.
+- Phones show only the name and Contact in the masthead; the footer carries every page.
+  On /hockey/, Contact jumps to `#assignments`.
+- No photo counts or visible numbering. Photo anchors (`id:` in the gallery files) never change.
 
 ## History
 

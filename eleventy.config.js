@@ -10,19 +10,6 @@ const URL_IMG = "/img/";
 
 // Widths are capped at each master's own width (no upscaling).
 const WIDTHS = [480, 800, 1200, 1600, 2200, 3000, "auto"];
-const THUMB_WIDTHS = [240, 480];
-
-// Grid-aware `sizes` per row type. Desktop starts at 1100px (12 columns,
-// content max 1520px, side margin ~4.4vw). Tablet 700–1099 (8 columns).
-const SIZES = {
-  full: "(min-width: 1100px) min(1520px, 91vw), 100vw",
-  wide: "(min-width: 1100px) min(1140px, 68vw), 100vw",
-  upright: "(min-width: 1100px) min(500px, 30vw), (min-width: 700px) 60vw, 92vw",
-  coda: "(min-width: 1100px) min(1010px, 61vw), 100vw",
-  opener: "(min-width: 1100px) min(1010px, 61vw), 100vw",
-  preview: "(min-width: 1100px) 34vw, 100vw",
-  small: "(min-width: 700px) 30vw, 92vw",
-};
 
 function imageOptions(widths) {
   return {
@@ -61,24 +48,6 @@ function pictureHtml(meta, { alt, sizes, eager = false, cls = "" }) {
     decoding: eager ? "sync" : "async",
     ...(eager ? { fetchpriority: "high" } : {}),
     ...(cls ? { class: cls } : {}),
-  });
-}
-
-// Number plates: single photos get "07", pairs get "04–05". Anchor id = first number.
-function numberPlates(plates) {
-  let n = 0;
-  const pad = (x) => String(x).padStart(2, "0");
-  return (plates || []).map((p) => {
-    const photos = (p.photos || [{ file: p.file, alt: p.alt }]).map((ph) => ({
-      ...ph,
-      r: ratio(ph.file),
-    }));
-    const total = photos.reduce((s, ph) => s + ph.r, 0);
-    photos.forEach((ph) => (ph.share = ph.r / total));
-    const first = n + 1;
-    n += photos.length;
-    const label = photos.length > 1 ? `${pad(first)}–${pad(n)}` : pad(first);
-    return { ...p, photos, r: photos[0].r, num: label, anchor: String(first) };
   });
 }
 
@@ -134,7 +103,6 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({
     "src/fonts": "fonts",
     "src/css": "css",
-    "src/js": "js",
     "src/favicon.svg": "favicon.svg",
     CNAME: "CNAME",
   });
@@ -142,57 +110,18 @@ export default function (eleventyConfig) {
 
   eleventyConfig.on("eleventy.before", checkGps);
 
-  eleventyConfig.addFilter("numberPlates", numberPlates);
   eleventyConfig.addFilter("ratio", ratio);
-  eleventyConfig.addFilter("plateCount", (plates) =>
-    (plates || []).reduce((s, p) => s + (p.photos ? p.photos.length : 1), 0)
-  );
 
-  // {% photo "hockey/x.jpg", "alt", "full" %}  -> <picture>
-  eleventyConfig.addAsyncShortcode("photo", async (file, alt, sizeKey = "full", eager = false) => {
+  // {% photo "hockey/x.jpg", "alt", "<sizes>", eager %}  -> <div class="ph"><picture>
+  // Only the first photo on a page should be eager; the rest lazy-load.
+  eleventyConfig.addAsyncShortcode("photo", async (file, alt, sizes = "100vw", eager = false) => {
     const meta = await processPhoto(file);
     const r = ratioOf(meta).toFixed(4);
     return `<div class="ph" style="--r:${r}">${pictureHtml(meta, {
       alt,
-      sizes: SIZES[sizeKey] || sizeKey,
+      sizes,
       eager,
     })}</div>`;
-  });
-
-  // Pair item: flex-grow equal to aspect ratio gives both photos the same height.
-  eleventyConfig.addAsyncShortcode("pairPhoto", async (file, alt, share) => {
-    const meta = await processPhoto(file);
-    const r = ratioOf(meta);
-    const pct = Math.round((share || 0.5) * 91);
-    return `<div class="pair-item ${r >= 1 ? "is-h" : "is-v"}" style="--r:${r.toFixed(4)};flex-grow:${r.toFixed(4)}">${pictureHtml(meta, {
-      alt,
-      sizes: `(min-width: 700px) ${pct}vw, 100vw`,
-    })}</div>`;
-  });
-
-  // Index thumbnail at a fixed height.
-  eleventyConfig.addAsyncShortcode("thumb", async (file, alt) => {
-    const meta = await processPhoto(file, THUMB_WIDTHS);
-    const r = ratioOf(meta);
-    const w = Math.round(96 * r);
-    return pictureHtml(meta, { alt, sizes: `${w}px` });
-  });
-
-  // Art-directed opener: one photo for phones, another for wider screens.
-  eleventyConfig.addAsyncShortcode("opener", async (wideFile, wideAlt, phoneFile) => {
-    const wide = await processPhoto(wideFile);
-    const phone = await processPhoto(phoneFile);
-    const srcset = (m, fmt) => m[fmt].map((e) => `${e.url} ${e.width}w`).join(", ");
-    const big = (m) => m.jpeg[m.jpeg.length - 1];
-    const pw = big(phone);
-    const ww = big(wide);
-    const phoneSizes = "92vw";
-    return `<div class="ph" style="--r:${(ww.width / ww.height).toFixed(4)}"><picture>
-  <source media="(max-width: 699px)" type="image/avif" srcset="${srcset(phone, "avif")}" sizes="${phoneSizes}" width="${pw.width}" height="${pw.height}">
-  <source media="(max-width: 699px)" type="image/jpeg" srcset="${srcset(phone, "jpeg")}" sizes="${phoneSizes}" width="${pw.width}" height="${pw.height}">
-  <source type="image/avif" srcset="${srcset(wide, "avif")}" sizes="${SIZES.opener}">
-  <img src="${ww.url}" srcset="${srcset(wide, "jpeg")}" sizes="${SIZES.opener}" width="${ww.width}" height="${ww.height}" alt="${wideAlt.replace(/"/g, "&quot;")}" loading="eager" fetchpriority="high" decoding="sync">
-</picture></div>`;
   });
 
   // Open Graph image: 1200 x 630 crop of a page's lead photo. The filter returns

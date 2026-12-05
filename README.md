@@ -8,17 +8,16 @@ GitHub Actions on every push to `main`. No server, no database, no scheduled job
 
 | Page | What |
 |---|---|
-| `/` | Opening hockey photograph, a one-line introduction, previews of Hockey, Street and Elsewhere, and the assignment contact |
-| `/hockey/` | The main portfolio: 11 photographs, hand-sequenced, in its own dark single-column layout for editors and media-relations staff |
-| `/street/` | Street and travel together: 13 photographs, slower pacing, place and date only |
-| `/elsewhere/` | Aviation, birds and the coast. Linked from home and the footer, not the main navigation |
-| `/about/`, `/contact/` | Short biography with a facts list, and the email address |
+| `/` | Name, role and location, the opening hockey photograph with a link to Hockey, one Street preview, and the assignment contact block |
+| `/hockey/` | The main portfolio, hand-sequenced, ending in the `#assignments` contact block |
+| `/street/` | Street and travel together, same one-column layout as Hockey, place names as captions |
+| `/elsewhere/` | Aviation, birds and the coast. Linked from the footer, not the main navigation |
+| `/about/`, `/contact/` | A short first-person introduction with Palomino, and the email address |
 
-Navigation is Hockey, Street, About, Contact. The design (called "Dateline") uses a grey
-ground tuned for white ice, Newsreader for text and Schibsted Grotesk for captions and
-navigation. The full rationale, research and design system are in
-[`docs/redesign/`](docs/redesign/), along with the [original brief](docs/redesign/brief.md)
-and a list of where the build differs from the proposal.
+Navigation is Hockey, Street, About, Contact; the footer adds Elsewhere and LinkedIn. Every
+page uses the dark look first built for `/hockey/` (December 2026): ground `#101820`, Archivo
+600 for the name and headings, system sans for everything else. The earlier "Dateline"
+proposal, research and brief are in [`docs/redesign/`](docs/redesign/).
 
 The previous site (R2 bucket, `catalog.json`, slideshow, lightbox) and its documentation were
 removed. They survive in git history: commit
@@ -33,24 +32,25 @@ old site, with its README, ROADMAP, architecture review and build prompts.
 2. **Put the file in the gallery folder**: `src/photos/hockey/`, `src/photos/street/`
    or `src/photos/elsewhere/`. Lowercase file names.
 3. **Add it to the gallery file** in `src/_data/galleries/` (`hockey.yml`, `street.yml`,
-   `elsewhere.yml`). Order in the file is the order on the page:
+   `elsewhere.yml`). Order in the file is the order on the page; to reorder, move a whole
+   block (from its `- ` line to the next):
 
    ```yaml
-   - row: full            # full | wide | upright | pair | coda
+   - row: full            # hockey: lead | full | medium | upright | pair
+     id: 13               # street: wide | upright | pair | coda
      file: hockey/dsc04395.jpg
      alt: What is in the picture, in plain words.
-     caption: One plain sentence. (Hockey only; Street and Elsewhere use dateline alone.)
-     dateline: San Jose. January 2026.
+     caption: One plain line, facts only. Optional.
    ```
 
-   `wide` takes `side: left` or `side: right`. `upright` takes `side: center` or
-   `side: right`. A `pair` has `photos:` with two `file`/`alt` entries and one caption.
-   The comment at the top of `hockey.yml` explains each row type.
+   `id` is the photo's link anchor (`/hockey/#13`). Never renumber existing ones; give a new
+   photo an unused number. A `pair` has `photos:` with two `file`/`alt` entries, and either one
+   `caption` for both or a `caption` on each photo. The comment at the top of each file
+   explains the rest. Hockey and Street use `src/_includes/gallery.njk`; Elsewhere is
+   `src/elsewhere.njk`.
 
-   **Hockey is different.** Edit `src/_data/galleries/hockey.yml`; to reorder, move a whole
-   block. Rows are `lead` (first only) `| full | medium | upright | pair`, captions are
-   optional, and there are no datelines. The comment at the top of the file explains it.
-   The layout is `src/_includes/hockey.njk` and `src/css/hockey.css`.
+   **Homepage photos** are set by hand in `src/index.njk`: change the file path, alt text,
+   caption and link there.
 4. **Commit and push to `main`.** The site updates in about two minutes.
 
 The build stops with an error if a photo has no alt text, if a file is missing, or if a
@@ -75,10 +75,10 @@ several widths. Later builds reuse them.
 | `src/_data/galleries/*.yml` | Photo order, captions, alt text |
 | `src/index.njk` | Homepage (its photos are chosen in this file) |
 | `src/about.njk`, `src/contact.njk` | About and Contact text |
-| `src/css/site.css` | All styles. Colours and spacing are tokens at the top |
-| `src/_includes/` | Page shell, gallery layout, assignment band |
+| `src/css/site.css` | All styles (the only stylesheet). Colours and spacing are tokens at the top |
+| `src/_includes/` | Page shell (`base.njk`), Hockey/Street layout (`gallery.njk`), Home contact block |
 | `src/_data/redirects.yml` | Old URLs that forward to new pages |
-| `eleventy.config.js` | Image sizes, plate numbering, GPS check |
+| `eleventy.config.js` | Image sizes, Open Graph images, GPS check |
 | `.github/workflows/deploy.yml` | Build and deploy on push to `main` |
 
 ## Deployment
@@ -93,6 +93,5 @@ cached between runs, so a deploy without new photos takes about two minutes end 
   3000 px Lightroom exports.
 - `confirm:` notes in `src/_data/galleries/*.yml` list facts still to check (mostly venues and
   opponents). They never appear on the site.
-- `src/about.njk` has a TODO for a sentence about hockey background.
 - The old R2 bucket and its four repository secrets can be deleted once the bucket is no longer
   needed as a backup.

@@ -5,14 +5,11 @@ description: Contact Neil Kodner about hockey assignments and editorial work.
 permalink: /contact/
 bodyClass: page-contact
 ---
-<div class="wrap grid contact">
-  <h1>Contact</h1>
-  <div class="contact-body">
-    <p class="contact-mail"><a class="big-mail" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-    <p><button class="copy" type="button" data-copy="{{ site.email }}">Copy address</button></p>
-    <p class="contact-note">For an assignment, include the date, the venue and your deadline. I’m based in Los Gatos, California, on Pacific time.</p>
-    <ul class="contact-links">
-      <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
-    </ul>
+<div class="pg">
+  <div class="text contact">
+    <header class="pg-head"><h1>Contact</h1></header>
+    <p class="mail-line contact-mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p class="note">For assignments, please include the date, venue, and deadline.</p>
+    <p class="where">Based in {{ site.location }}.</p>
   </div>
 </div>
