@@ -16,9 +16,7 @@
 #
 # `confirm:` notes are for Neil and never appear on the site.
 # Dates come from the original files' capture dates.
-#
-# Not in the sequence: hockey/dscf0958.jpg (upper-deck view of SAP Center,
-# December 2024). The file is kept but no page uses it.
+# Next unused id: 23.
 
 title: Hockey
 slug: hockey
@@ -50,16 +48,47 @@ plates:
     caption: San Jose State vs. Santa Clara. San Jose, January 2026.
 
   - row: full
+    id: 13
+    file: hockey/dsc04460.jpg
+    alt: San Jose State players pile together celebrating a goal, one shouting with a stick raised, as fans in the stands applaud.
+    caption: San Jose State, January 2026.
+    confirm: Same night as photo 1 by capture date (31 January 2026); Santa Clara game?
+
+  - row: full
     id: 11
     file: hockey/dscf0880.jpg
     alt: A Sharks player in teal skates past the boards with his arm raised as the crowd behind the glass stands and cheers.
     caption: Sharks. SAP Center, San Jose, November 2024.
+
+  - row: medium
+    id: 14
+    file: hockey/dscf0958.jpg
+    alt: SAP Center seen from the upper deck during a Sharks game against Utah, fans in the foreground with their arms raised.
+    caption: Sharks vs. Utah. SAP Center, San Jose, December 2024.
 
   - row: upright
     id: 2
     file: hockey/dsc04674.jpg
     alt: A San Jose State player, number 15, follows through on a slapshot.
     confirm: Opponent and venue (November 2024).
+
+  - row: full
+    id: 15
+    file: hockey/dsc04411.jpg
+    alt: A USC player in cardinal and gold and a San Jose State player collide along the boards; the San Jose State player is upended mid-fall.
+    caption: San Jose State vs. USC, November 2024.
+
+  - row: medium
+    id: 16
+    file: hockey/dsc04718.jpg
+    alt: A referee hops over the boards into the San Jose State bench with arms out as a San Jose State player and a USC player skate past.
+    caption: San Jose State vs. USC, November 2024.
+
+  - row: full
+    id: 17
+    file: hockey/dsc06031.jpg
+    alt: A San Jose State player raises a stick after scoring as the Santa Clara goaltender and a defender look on and fans cheer behind the glass.
+    caption: San Jose State vs. Santa Clara, February 2025.
 
   - row: pair
     id: 8
@@ -71,14 +100,48 @@ plates:
     confirm: Opponent and venue (February 2025).
 
   - row: medium
+    id: 18
+    file: hockey/dsc06027.jpg
+    alt: A San Jose State player and a Santa Clara player skate side by side, sticks crossed, watching the play.
+    caption: San Jose State vs. Santa Clara, February 2025.
+
+  - row: upright
+    id: 19
+    file: hockey/315a6887.jpg
+    alt: Seen from behind the net, a goaltender in a white Sharks jersey drops to the ice as the puck flies past at shoulder height from a shooter in black.
+    caption: December 2019.
+    confirm: Teams and rink.
+
+  - row: medium
     id: 10
     file: hockey/dsc04505.jpg
     alt: The San Jose State goaltender and a teammate stand together by the boards during a stoppage.
+
+  - row: full
+    id: 20
+    file: hockey/315a6075.jpg
+    alt: A goaltender in a teal Sharks jersey dives across the crease, stretching a stick along the ice, while players skate past the net.
+    caption: November 2019.
+    confirm: Teams and rink.
 
   - row: upright
     id: 7
     file: hockey/dsc04254.jpg
     alt: A San Jose State player leans into a shot along the boards, with fans in the seats above.
+
+  - row: medium
+    id: 21
+    file: hockey/dsc05881.jpg
+    alt: A San Jose State player kneels on the ice after a goal as a teammate hugs him and another skates in with arms spread wide.
+    caption: San Jose State, February 2025.
+    confirm: Same night as photos 17 and 18 by capture date (1 February 2025); Santa Clara game?
+
+  - row: upright
+    id: 22
+    file: hockey/dsc04504.jpg
+    alt: The San Jose State goaltender and a teammate, number 26, hug on the ice, sticks crossed behind them.
+    caption: San Jose State, January 2026.
+    confirm: Same night as photo 1 by capture date (31 January 2026); Santa Clara game?
 
   - row: medium
     id: 12
