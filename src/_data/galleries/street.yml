@@ -56,6 +56,13 @@ plates:
     caption: The Embarcadero, San Francisco.
     date: March 2026
 
+  - row: upright
+    id: 14
+    file: street/dsc09339.jpg
+    alt: Waves break over dark rocks in the foreground, with the red Golden Gate Bridge and a brick fort beneath its arch against a pale pink and blue sky.
+    caption: Golden Gate Bridge, San Francisco.
+    date: March 2026
+
   - row: wide
     id: 6
     file: street/l1011730.jpg
@@ -96,6 +103,13 @@ plates:
     alt: Black and white. The Public Market Center sign and clock above wet cobblestones.
     caption: Pike Place Market, Seattle.
     date: April 2026
+
+  - row: upright
+    id: 15
+    file: street/dsc09434.jpg
+    alt: Tall purple flower spikes fill the shaded foreground, with the Golden Gate Bridge and a brick fort lit by low sun across the water behind them.
+    caption: Golden Gate Bridge, San Francisco.
+    date: March 2026
 
   - row: wide
     id: 12
