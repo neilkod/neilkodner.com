@@ -1,27 +1,19 @@
 ---
-layout: base.njk
-title: Elsewhere
-description: Aviation, birds and California landscapes, photographed by Neil Kodner.
-ogPhoto: elsewhere/dsc01346.jpg
 permalink: /elsewhere/
-bodyClass: page-elsewhere
+noindex: true
+eleventyExcludeFromCollections: true
 ---
-{#- Order, captions, anchors and alt text: src/_data/galleries/elsewhere.yml. #}
-{%- set g = galleries.elsewhere %}
-<div class="pg">
-  <header class="pg-head">
-    <h1>{{ g.title }}</h1>
-    <p>{{ g.standfirst }}</p>
-  </header>
-  <div class="justified">
-  {%- asyncEach p in g.plates %}
-    <figure class="j-item" id="{{ p.id }}" style="--r:{{ p.file | ratio }}">
-      {% photo p.file, p.alt, "(min-width: 1100px) 34vw, (min-width: 700px) 50vw, calc(100vw - 32px)", loop.first %}
-      {%- if p.caption %}
-      <figcaption class="cap">{{ p.caption }}</figcaption>
-      {%- endif %}
-    </figure>
-  {%- endeach %}
-  </div>
-  <p class="back">More in <a href="/hockey/">Hockey</a> and <a href="/street/">Street</a>.</p>
-</div>
+{#- Elsewhere was split into Places and Flight in December 2026. Photo links keep
+    working: /elsewhere/#1 to #5 are in Flight, the rest in Places, with the same ids. -#}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ site.url }}/places/">
+<script>location.replace((/^#[1-5]$/.test(location.hash) ? "/flight/" : "/places/") + location.hash)</script>
+<meta http-equiv="refresh" content="0; url=/places/">
+</head>
+<body><p>These photographs are now in <a href="/places/">Places</a> and <a href="/flight/">Flight</a>.</p></body>
+</html>

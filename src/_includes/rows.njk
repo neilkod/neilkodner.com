@@ -1,0 +1,21 @@
+---
+layout: base.njk
+---
+{#- Places and Flight. Order, captions, anchors and alt text: src/_data/galleries/<gallery>.yml. #}
+{%- set g = galleries[gallery] %}
+<div class="pg">
+  <header class="pg-head">
+    <h1>{{ g.title }}</h1>
+    <p>{{ g.standfirst }}</p>
+  </header>
+  <div class="justified">
+  {%- asyncEach p in g.plates %}
+    <figure class="j-item" id="{{ p.id }}" style="--r:{{ p.file | ratio }}">
+      {% photo p.file, p.alt, "(min-width: 1320px) 800px, (min-width: 700px) 60vw, calc(100vw - 32px)", loop.first %}
+      {%- if p.caption %}
+      <figcaption class="cap">{{ p.caption }}</figcaption>
+      {%- endif %}
+    </figure>
+  {%- endeach %}
+  </div>
+</div>

@@ -56,13 +56,6 @@ plates:
     caption: The Embarcadero, San Francisco.
     date: March 2026
 
-  - row: wide
-    id: 6
-    file: street/l1011730.jpg
-    alt: The red Wrigley Field marquee seen through red petunias in the foreground.
-    caption: Wrigley Field, Chicago.
-    date: July 2025
-
   - row: pair
     id: 7
     photos:
@@ -76,26 +69,12 @@ plates:
         caption: Old Street, London.
         date: May 2025
 
-  - row: upright
-    id: 9
-    file: street/l1011672.jpg
-    alt: The Chicago Theatre's vertical sign glows at night above a manhole cover in the street.
-    caption: State Street, Chicago.
-    date: July 2025
-
   - row: wide
     id: 10
     file: street/l1000632.jpg
     alt: Black and white. A baker works behind trays of fresh bagels.
     caption: New York.
     date: August 2024
-
-  - row: wide
-    id: 11
-    file: street/dsc09829.jpg
-    alt: Black and white. The Public Market Center sign and clock above wet cobblestones.
-    caption: Pike Place Market, Seattle.
-    date: April 2026
 
   - row: wide
     id: 12

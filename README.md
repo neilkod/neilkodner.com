@@ -11,10 +11,12 @@ GitHub Actions on every push to `main`. No server, no database, no scheduled job
 | `/` | Name, role and location, the opening hockey photograph with a link to Hockey, one Street preview, and the assignment contact block |
 | `/hockey/` | The main portfolio, hand-sequenced, ending in the `#assignments` contact block |
 | `/street/` | Street and travel together, same one-column layout as Hockey, place names as captions |
-| `/elsewhere/` | Aviation, birds and California landscapes |
+| `/places/` | Landscapes, travel, landmarks and drone photos, in rows |
+| `/flight/` | Air shows and birds, in rows |
+| `/elsewhere/` | Forwards old links to Places or Flight |
 | `/about/`, `/contact/` | A short first-person introduction with Palomino, and the email address |
 
-Navigation is Hockey, Street, Elsewhere, About, Contact; the footer adds LinkedIn. Every
+Navigation is Hockey, Street, Places, Flight, About, Contact; the footer adds LinkedIn. Every
 page uses the dark look first built for `/hockey/` (December 2026): ground `#101820`, Archivo
 600 for the name and headings, system sans for everything else. The earlier "Dateline"
 proposal, research and brief are in [`docs/redesign/`](docs/redesign/).
@@ -27,7 +29,7 @@ old site, with its README, ROADMAP, architecture review and build prompts.
 ## Publishing photos
 
 **With Claude Code:** export JPEGs from Lightroom, at any size, into
-`~/Pictures/Portfolio Inbox`, then type `/add-photos hockey` (or `street`, `elsewhere`) in this
+`~/Pictures/Portfolio Inbox`, then type `/add-photos hockey` (or `street`, `places`, `flight`) in this
 project. It resizes them, writes the alt text and captions, picks a spot in the gallery, shows a
 screenshot, and publishes after a yes. The skill is in `.claude/skills/add-photos/`.
 
@@ -36,10 +38,10 @@ screenshot, and publishes after a yes. The skill is in `.claude/skills/add-photo
 1. **Export from Lightroom.** JPEG, sRGB, long edge 3000 px, quality 88,
    output sharpening Screen / Standard, metadata "Copyright & Contact Info Only",
    **Remove Location Info** on.
-2. **Put the file in the gallery folder**: `src/photos/hockey/`, `src/photos/street/`
-   or `src/photos/elsewhere/`. Lowercase file names.
+2. **Put the file in the gallery folder**: `src/photos/hockey/`, `src/photos/street/`,
+   `src/photos/places/` or `src/photos/flight/`. Lowercase file names.
 3. **Add it to the gallery file** in `src/_data/galleries/` (`hockey.yml`, `street.yml`,
-   `elsewhere.yml`). Order in the file is the order on the page; to reorder, move a whole
+   `places.yml`, `flight.yml`). Order in the file is the order on the page; to reorder, move a whole
    block (from its `- ` line to the next):
 
    ```yaml
@@ -53,8 +55,8 @@ screenshot, and publishes after a yes. The skill is in `.claude/skills/add-photo
    `id` is the photo's link anchor (`/hockey/#13`). Never renumber existing ones; give a new
    photo an unused number. A `pair` has `photos:` with two `file`/`alt` entries, and either one
    `caption` for both or a `caption` on each photo. The comment at the top of each file
-   explains the rest. Hockey and Street use `src/_includes/gallery.njk`; Elsewhere is
-   `src/elsewhere.njk`.
+   explains the rest. Hockey and Street use `src/_includes/gallery.njk`; Places and
+   Flight use `src/_includes/rows.njk`.
 
    **Homepage photos** are set by hand in `src/index.njk`: change the file path, alt text,
    caption and link there.

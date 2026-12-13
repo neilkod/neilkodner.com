@@ -6,7 +6,7 @@ Photography portfolio. Eleventy 3 static site, deployed to GitHub Pages by
 ## Development
 
 `npm install`, then `npm start` (dev server on :8080) or `npm run build` (output in `_site/`).
-Node 20+. The only client-side JavaScript is the GoatCounter visit counter
+Node 20+. Client-side JavaScript: the GoatCounter visit counter
 (`src/_includes/base.njk`): no cookies, so no consent banner. Keep it that way.
 
 ## Content
@@ -16,7 +16,8 @@ Node 20+. The only client-side JavaScript is the GoatCounter visit counter
   for Neil and are never rendered.
 - Homepage photo choices are hard-coded in `src/index.njk`. Its opening photo has a vertical crop
   for phones in `src/photos/home/`.
-- Hockey and Street share `src/_includes/gallery.njk`; Elsewhere is `src/elsewhere.njk`.
+- Hockey and Street share `src/_includes/gallery.njk`; Places and Flight share
+  `src/_includes/rows.njk`. `src/elsewhere.njk` only forwards old links to those two.
 - Never invent captions, credits, clients, dates or biography. Capture dates come from the
   photo files. Anything unknown stays out or goes in a `confirm:` note.
 

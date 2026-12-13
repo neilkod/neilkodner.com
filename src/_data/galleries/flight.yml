@@ -1,0 +1,34 @@
+# Flight: air shows and birds.
+# To reorder, move a whole block. Photos sit side by side in rows on wider screens.
+# id:      the photo's link, such as /flight/#1. Never renumber.
+# caption: optional, the subject or place. Leave it out when it adds nothing.
+# date:    capture date from the original file. Not shown on the site.
+# alt:     describes the picture. Required, never shown.
+
+title: Flight
+standfirst: Air shows and birds.
+
+plates:
+  - id: 1
+    file: flight/dsc01346.jpg
+    alt: Four USAF Thunderbirds F-16s fly in tight diamond formation, trailing smoke.
+    caption: USAF Thunderbirds.
+    date: June 2025
+  - id: 4
+    file: flight/dsc08111.jpg
+    alt: A double-crested cormorant spreads its wings to dry on a branch over brown water.
+    caption: Cormorant.
+    date: February 2026
+  - id: 3
+    file: flight/dsc01583.jpg
+    alt: Five Thunderbirds jets climb in formation against a blue sky, smoke trails behind them.
+    caption: USAF Thunderbirds.
+    date: June 2025
+  - id: 5
+    file: flight/dsc08948.jpg
+    alt: A duck on a concrete ledge shakes water from its bill, droplets in the air.
+    date: February 2026
+  - id: 2
+    file: flight/dsc00933.jpg
+    alt: Two pilots in an open-canopy jet give a wave before taxiing.
+    date: June 2025

@@ -4,7 +4,7 @@
 - { from: /photography/hockey/select-images/, to: /hockey/ }
 - { from: /photography/places/new-york-city/, to: /street/ }
 - { from: /photography/places/seattle/, to: /street/ }
-- { from: /photography/aviation/usaf-thunderbirds/, to: /elsewhere/ }
-- { from: /photography/aviation/other/, to: /elsewhere/ }
+- { from: /photography/aviation/usaf-thunderbirds/, to: /flight/ }
+- { from: /photography/aviation/other/, to: /flight/ }
 - { from: /album.html, to: / }
 - { from: /photo/, to: / }
