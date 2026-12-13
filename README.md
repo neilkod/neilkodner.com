@@ -11,7 +11,7 @@ GitHub Actions on every push to `main`. No server, no database, no scheduled job
 | `/` | Name, role and location, the opening hockey photograph with a link to Hockey, one Street preview, and the assignment contact block |
 | `/hockey/` | The main portfolio, hand-sequenced, ending in the `#assignments` contact block |
 | `/street/` | Street and travel together, same one-column layout as Hockey, place names as captions |
-| `/elsewhere/` | Aviation, birds and the coast. Linked from the footer, not the main navigation |
+| `/elsewhere/` | Aviation, birds and California landscapes. Linked from the footer, not the main navigation |
 | `/about/`, `/contact/` | A short first-person introduction with Palomino, and the email address |
 
 Navigation is Hockey, Street, About, Contact; the footer adds Elsewhere and LinkedIn. Every

@@ -1,11 +1,11 @@
-# Elsewhere: aviation, birds, the coast. Shown as justified rows; order matters.
+# Elsewhere: aviation, birds, California landscapes. Shown as justified rows; order matters.
 # id:      keeps old links such as /elsewhere/#4 working. Never renumber.
 # caption: optional, the subject or place. Leave it out when it adds nothing.
 # date:    capture date from the original file. Not shown on the site.
 # alt:     describes the picture. Required, never shown.
 
 title: Elsewhere
-standfirst: Aviation, birds and the California coast.
+standfirst: Aviation, birds and California landscapes.
 
 plates:
   - id: 1
@@ -22,6 +22,11 @@ plates:
     alt: Five Thunderbirds jets climb in formation against a blue sky, smoke trails behind them.
     caption: USAF Thunderbirds.
     date: June 2025
+  - id: 10
+    file: elsewhere/dsc09339.jpg
+    alt: Waves break over dark rocks in the foreground, with the red Golden Gate Bridge and a brick fort beneath its arch against a pale pink and blue sky.
+    caption: Golden Gate Bridge, San Francisco.
+    date: March 2026
   - id: 4
     file: elsewhere/dsc08111.jpg
     alt: A double-crested cormorant spreads its wings to dry on a branch over brown water.
@@ -44,6 +49,11 @@ plates:
     file: elsewhere/l1000347.jpg
     alt: The pilings of a pier silhouetted against an orange sunset, reflected on wet sand.
     date: December 2025
+  - id: 11
+    file: elsewhere/dsc09434.jpg
+    alt: Tall purple flower spikes fill the shaded foreground, with the Golden Gate Bridge and a brick fort lit by low sun across the water behind them.
+    caption: Golden Gate Bridge, San Francisco.
+    date: March 2026
   - id: 9
     file: elsewhere/dji_20260427193101_0006_d.jpg
     alt: Two tennis courts seen from directly above, blue and green among trees.
