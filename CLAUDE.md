@@ -6,7 +6,8 @@ Photography portfolio. Eleventy 3 static site, deployed to GitHub Pages by
 ## Development
 
 `npm install`, then `npm start` (dev server on :8080) or `npm run build` (output in `_site/`).
-Node 20+. No client-side JavaScript.
+Node 20+. The only client-side JavaScript is the GoatCounter visit counter
+(`src/_includes/base.njk`): no cookies, so no consent banner. Keep it that way.
 
 ## Content
 
