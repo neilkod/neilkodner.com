@@ -124,6 +124,24 @@ export default function (eleventyConfig) {
     })}</div>`;
   });
 
+  // {% photoWithPhone "wide.jpg", "phone.jpg", "alt", "<wide sizes>" %}
+  // Two crops of one moment: phones held upright load the second file, every other
+  // screen the first. For the opening photo, so it loads eagerly. Keep the media
+  // query in step with .h-lead in site.css.
+  eleventyConfig.addAsyncShortcode("photoWithPhone", async (file, phoneFile, alt, sizes) => {
+    const meta = await processPhoto(file);
+    const phone = await processPhoto(phoneFile);
+    const sources = ["avif", "jpeg"]
+      .map((f) => {
+        const { width, height } = phone[f].at(-1);
+        const srcset = phone[f].map((e) => e.srcset).join(", ");
+        return `<source media="(max-width: 699px) and (orientation: portrait)" type="image/${f}" srcset="${srcset}" sizes="calc(100vw - 32px)" width="${width}" height="${height}">`;
+      })
+      .join("");
+    const html = pictureHtml(meta, { alt, sizes, eager: true });
+    return `<div class="ph" style="--r:${ratioOf(meta).toFixed(4)}">${html.replace("<picture>", `<picture>${sources}`)}</div>`;
+  });
+
   // Open Graph image: 1200 x 630 crop of a page's lead photo. The filter returns
   // the URL right away; the files are written before the build finishes.
   const ogJobs = new Map();
