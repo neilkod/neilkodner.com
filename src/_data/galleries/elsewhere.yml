@@ -22,6 +22,11 @@ plates:
     alt: Five Thunderbirds jets climb in formation against a blue sky, smoke trails behind them.
     caption: USAF Thunderbirds.
     date: June 2025
+  - id: 10
+    file: elsewhere/dsc09339.jpg
+    alt: Waves break over dark rocks in the foreground, with the red Golden Gate Bridge and a brick fort beneath its arch against a pale pink and blue sky.
+    caption: Golden Gate Bridge, San Francisco.
+    date: March 2026
   - id: 12
     file: elsewhere/r0001489.jpg
     alt: Half Dome rises over a deep valley under broken clouds, with a person sitting small on a ledge between two pines at left.
@@ -50,6 +55,11 @@ plates:
     file: elsewhere/l1000106.jpg
     alt: Sea foam on wet sand catches the last of the sunset light.
     date: December 2025
+  - id: 14
+    file: elsewhere/dsc06454.jpg
+    alt: El Capitan at left and dark cliffs at right frame a shallow river, with a weathered fallen tree trunk in the foreground.
+    caption: El Capitan, Yosemite.
+    date: October 2026
   - id: 15
     file: elsewhere/r0001463.jpg
     alt: The tops of the Golden Gate Bridge's towers stand above a sea of fog, with the San Francisco skyline in silhouette behind.
