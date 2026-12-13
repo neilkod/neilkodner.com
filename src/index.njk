@@ -13,9 +13,10 @@ bodyClass: page-home
     <p class="h-avail">Available for editorial and team assignments.</p>
   </header>
 
-  {#- Hero: the Sharks frame (/hockey/#11), so Home and Hockey open on different photos. #}
-  <figure class="h-lead" style="--r:{{ 'hockey/dscf0880.jpg' | ratio }}">
-    {% photo "hockey/dscf0880.jpg", "Joe Pavelski, in a teal Sharks jersey, skates past the boards with his arm raised as the crowd behind the glass stands and cheers.", "(min-width: 700px) and (min-height: 560px) min(1200px, 91vw, calc((100vh - 210px) * 1.5)), (min-width: 700px) 91vw, calc(100vw - 32px)", true %}
+  {#- Hero: the Sharks frame (/hockey/#11), so Home and Hockey open on different photos.
+      Phones held upright get a vertical crop of it, src/photos/home/dscf0880-vertical.jpg. #}
+  <figure class="h-lead" style="--r:{{ 'hockey/dscf0880.jpg' | ratio }};--r-phone:{{ 'home/dscf0880-vertical.jpg' | ratio }}">
+    {% photoWithPhone "hockey/dscf0880.jpg", "home/dscf0880-vertical.jpg", "Joe Pavelski, in a teal Sharks jersey, skates past the boards with his arm raised as the crowd behind the glass stands and cheers.", "(min-width: 700px) and (min-height: 560px) min(1200px, 91vw, calc((100vh - 210px) * 1.5)), (min-width: 700px) 91vw, calc(100vw - 32px)" %}
     <p class="go go-lead"><a href="/hockey/">View hockey portfolio</a></p>
     <figcaption>Joe Pavelski, Sharks Legends Game, Tech CU Arena, San Jose · November 2024</figcaption>
   </figure>

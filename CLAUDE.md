@@ -14,7 +14,8 @@ Node 20+. The only client-side JavaScript is the GoatCounter visit counter
 - Photos: `src/photos/<gallery>/*.jpg`, Lightroom exports (sRGB, 3000 px long edge, no GPS).
 - Order, captions, alt text: `src/_data/galleries/<gallery>.yml`. `confirm:` keys are notes
   for Neil and are never rendered.
-- Homepage photo choices are hard-coded in `src/index.njk`.
+- Homepage photo choices are hard-coded in `src/index.njk`. Its opening photo has a vertical crop
+  for phones in `src/photos/home/`.
 - Hockey and Street share `src/_includes/gallery.njk`; Elsewhere is `src/elsewhere.njk`.
 - Never invent captions, credits, clients, dates or biography. Capture dates come from the
   photo files. Anything unknown stays out or goes in a `confirm:` note.
