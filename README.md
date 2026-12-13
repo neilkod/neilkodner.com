@@ -26,7 +26,14 @@ old site, with its README, ROADMAP, architecture review and build prompts.
 
 ## Publishing photos
 
-1. **Export from Lightroom Classic.** JPEG, sRGB, long edge 3000 px, quality 88,
+**With Claude Code:** export JPEGs from Lightroom, at any size, into
+`~/Pictures/Portfolio Inbox`, then type `/add-photos hockey` (or `street`, `elsewhere`) in this
+project. It resizes them, writes the alt text and captions, picks a spot in the gallery, shows a
+screenshot, and publishes after a yes. The skill is in `.claude/skills/add-photos/`.
+
+**By hand:**
+
+1. **Export from Lightroom.** JPEG, sRGB, long edge 3000 px, quality 88,
    output sharpening Screen / Standard, metadata "Copyright & Contact Info Only",
    **Remove Location Info** on.
 2. **Put the file in the gallery folder**: `src/photos/hockey/`, `src/photos/street/`
