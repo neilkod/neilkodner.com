@@ -1,0 +1,78 @@
+# Places: landscapes, travel, landmarks and drone photos.
+# To reorder, move a whole block. Photos sit side by side in rows on wider screens.
+# id:      the photo's link, such as /places/#12. Never renumber. Next unused id: 20.
+# caption: optional, the subject or place. Leave it out when it adds nothing.
+# date:    capture date from the original file. Not shown on the site.
+# alt:     describes the picture. Required, never shown.
+
+title: Places
+standfirst: Landscapes and landmarks.
+
+plates:
+  - id: 12
+    file: places/r0001489.jpg
+    alt: Half Dome rises over a deep valley under broken clouds, with a person sitting small on a ledge between two pines at left.
+    caption: Half Dome, Yosemite.
+    date: October 2026
+  - id: 16
+    file: places/dji_20260802101643_0228_d.jpg
+    alt: Bixby Bridge's concrete arch spans a steep coastal canyon, seen from the air, with surf and turquoise water along the beach below.
+    caption: Bixby Bridge, Big Sur.
+    date: August 2026
+  - id: 15
+    file: places/r0001463.jpg
+    alt: The tops of the Golden Gate Bridge's towers stand above a sea of fog, with the San Francisco skyline in silhouette behind.
+    caption: Golden Gate Bridge, San Francisco.
+    date: October 2026
+  - id: 13
+    file: places/r0001597.jpg
+    alt: El Capitan's pale granite wall above autumn trees and a still, rock-strewn river.
+    caption: El Capitan, Yosemite.
+    date: October 2026
+  - id: 19
+    file: places/dsc09829.jpg
+    alt: Black and white. The Public Market Center sign and clock above wet cobblestones.
+    caption: Pike Place Market, Seattle.
+    date: April 2026
+  - id: 10
+    file: places/dsc09339.jpg
+    alt: Waves break over dark rocks in the foreground, with the red Golden Gate Bridge and a brick fort beneath its arch against a pale pink and blue sky.
+    caption: Golden Gate Bridge, San Francisco.
+    date: March 2026
+  - id: 7
+    file: places/l1000106.jpg
+    alt: Sea foam on wet sand catches the last of the sunset light.
+    date: December 2025
+  - id: 18
+    file: places/l1011672.jpg
+    alt: The Chicago Theatre's vertical sign glows at night above a manhole cover in the street.
+    caption: State Street, Chicago.
+    date: July 2025
+  - id: 14
+    file: places/dsc06454.jpg
+    alt: El Capitan at left and dark cliffs at right frame a shallow river, with a weathered fallen tree trunk in the foreground.
+    caption: El Capitan, Yosemite.
+    date: October 2026
+  - id: 6
+    file: places/dsc09360.jpg
+    alt: The Golden Gate Bridge seen through a chain-link fence hung with padlocks at dusk.
+    caption: Golden Gate Bridge, San Francisco.
+    date: March 2026
+  - id: 9
+    file: places/dji_20260427193101_0006_d.jpg
+    alt: Two tennis courts seen from directly above, blue and green among trees.
+    date: April 2026
+  - id: 11
+    file: places/dsc09434.jpg
+    alt: Tall purple flower spikes fill the shaded foreground, with the Golden Gate Bridge and a brick fort lit by low sun across the water behind them.
+    caption: Golden Gate Bridge, San Francisco.
+    date: March 2026
+  - id: 17
+    file: places/l1011730.jpg
+    alt: The red Wrigley Field marquee seen through red petunias in the foreground.
+    caption: Wrigley Field, Chicago.
+    date: July 2025
+  - id: 8
+    file: places/l1000347.jpg
+    alt: The pilings of a pier silhouetted against an orange sunset, reflected on wet sand.
+    date: December 2025

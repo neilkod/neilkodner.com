@@ -175,13 +175,20 @@ h2 { font-size: 24px; line-height: 1.15; letter-spacing: -0.005em; }
 .h-street h2 { margin-bottom: 2px; }
 .h-street > p { color: var(--ink-2); line-height: 1.35; margin-bottom: 14px; }
 .h-st { max-width: calc(88svh * var(--r)); margin-inline: auto; }
-.h-street a.ph-link { display: block; }
+.ph-link { display: block; }
+/* Places and Flight, side by side at every width. */
+.h-more { margin-top: 40px !important; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.h-more h2 { margin-top: 4px; font-size: 19px; }
+.h-more h2 a { display: inline-flex; align-items: center; min-height: 44px; text-decoration-color: var(--ink); text-underline-offset: 0.2em; }
+.h-more p { font-size: 14px; line-height: 1.35; color: var(--ink-2); }
 @media (min-width: 700px) {
   .h-head { padding-block: 10px 16px; display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
   .h-head h1 { font-size: 42px; }
   .h-role { font-size: 17px; color: var(--ink); }
   .h-avail { flex-basis: 100%; margin-top: -8px; }
-  .h-street { margin-top: 72px !important; }
+  .h-street, .h-more { margin-top: 72px !important; }
+  .h-more { gap: 24px; }
+  .h-more h2 { font-size: 24px; }
   .h-st { max-width: calc(80svh * var(--r)); }
 }
 @media (min-width: 1100px) {
@@ -200,7 +207,7 @@ h2 { font-size: 24px; line-height: 1.15; letter-spacing: -0.005em; }
   .page-home .h-head h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
-/* ---------- Elsewhere ---------- */
+/* ---------- Places and Flight ---------- */
 .justified { display: flex; flex-wrap: wrap; gap: 32px var(--g); margin-top: 8px; }
 .justified::after { content: ""; flex: 10 1 0; }
 .j-item { margin: 0; flex: 1 1 100%; min-width: 0; }
@@ -211,8 +218,6 @@ h2 { font-size: 24px; line-height: 1.15; letter-spacing: -0.005em; }
 @media (min-width: 1100px) {
   .j-item { flex-basis: calc(var(--r) * 320px); }
 }
-.back { margin-top: 32px !important; font-size: 15px; color: var(--ink-2); }
-.back a { display: inline-block; padding-block: 11px; color: var(--ink); }
 
 /* ---------- About and Contact ---------- */
 /* .text sits in .pg, so it shares the 1200px column; its lines keep a reading measure. */

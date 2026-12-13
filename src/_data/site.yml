@@ -9,6 +9,7 @@ goatcounter: https://neilkodner.goatcounter.com/count   # visit counts
 nav:
   - { title: Hockey, url: /hockey/ }
   - { title: Street, url: /street/ }
-  - { title: Elsewhere, url: /elsewhere/ }
+  - { title: Places, url: /places/ }
+  - { title: Flight, url: /flight/ }
   - { title: About, url: /about/ }
   - { title: Contact, url: /contact/ }

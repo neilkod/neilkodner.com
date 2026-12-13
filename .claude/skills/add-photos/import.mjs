@@ -1,6 +1,6 @@
 // Turns Lightroom exports into web masters for one gallery. Used by SKILL.md.
 //
-//   node .claude/skills/add-photos/import.mjs <hockey|street|elsewhere>
+//   node .claude/skills/add-photos/import.mjs <hockey|street|places|flight>
 //        [--inbox <dir>] [--only a.jpg,b.jpg] [--replace a.jpg] [--previews <dir>]
 //   node .claude/skills/add-photos/import.mjs --done a.jpg,b.jpg [--inbox <dir>]
 //
@@ -14,7 +14,7 @@ import sharp from "sharp";
 import exifr from "exifr";
 import yaml from "js-yaml";
 
-const GALLERIES = ["hockey", "street", "elsewhere"];
+const GALLERIES = ["hockey", "street", "places", "flight"];
 const LONG_EDGE = 3000;
 const { values: opt, positionals } = parseArgs({
   allowPositionals: true,
