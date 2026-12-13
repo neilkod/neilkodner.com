@@ -16,7 +16,7 @@
 #
 # `confirm:` notes are for Neil and never appear on the site.
 # Dates come from the original files' capture dates.
-# Next unused id: 23.
+# Next unused id: 24.
 
 title: Hockey
 slug: hockey
@@ -148,3 +148,10 @@ plates:
     file: hockey/l1000452.jpg
     alt: Black and white. A man in the stands films the game on his phone, the rink spread out below him.
     confirm: Which game and arena (March 2026).
+
+  - row: upright
+    id: 23
+    file: hockey/315a3247.jpg
+    alt: A Capital Thunder player in black and purple checks a San Jose Jr. Sharks player in white into the boards, ice chips flying, one skate off the ice.
+    caption: San Jose Jr. Sharks vs. Capital Thunder, December 2018.
+    confirm: Rink.
