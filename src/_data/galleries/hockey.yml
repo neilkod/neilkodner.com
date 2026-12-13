@@ -90,12 +90,20 @@ plates:
     alt: A San Jose State player raises a stick after scoring as the Santa Clara goaltender and a defender look on and fans cheer behind the glass.
     caption: San Jose State vs. Santa Clara, February 2025.
 
-  - row: full
-    id: 21
-    file: hockey/dsc05881.jpg
-    alt: A San Jose State player kneels on the ice after a goal as a teammate hugs him and another skates in with arms spread wide.
-    caption: San Jose State, February 2025.
-    confirm: Same night as photos 17 and 18 by capture date (1 February 2025); Santa Clara game?
+  - row: pair
+    id: 8
+    photos:
+      - file: hockey/dsc05875.jpg
+        alt: Two San Jose State players embrace after a goal while a teammate raises his stick.
+      - file: hockey/dsc05897.jpg
+        alt: A group of San Jose State players huddle together celebrating.
+    confirm: Opponent and venue (February 2025).
+
+  - row: medium
+    id: 18
+    file: hockey/dsc06027.jpg
+    alt: A San Jose State player and a Santa Clara player skate side by side, sticks crossed, watching the play.
+    caption: San Jose State vs. Santa Clara, February 2025.
 
   - row: upright
     id: 19
@@ -103,6 +111,11 @@ plates:
     alt: Seen from behind the net, a goaltender in a white Sharks jersey drops to the ice as the puck flies past at shoulder height from a shooter in black.
     caption: December 2019.
     confirm: Teams and rink.
+
+  - row: medium
+    id: 10
+    file: hockey/dsc04505.jpg
+    alt: The San Jose State goaltender and a teammate stand together by the boards during a stoppage.
 
   - row: full
     id: 20
@@ -117,10 +130,11 @@ plates:
     alt: A San Jose State player leans into a shot along the boards, with fans in the seats above.
 
   - row: medium
-    id: 18
-    file: hockey/dsc06027.jpg
-    alt: A San Jose State player and a Santa Clara player skate side by side, sticks crossed, watching the play.
-    caption: San Jose State vs. Santa Clara, February 2025.
+    id: 21
+    file: hockey/dsc05881.jpg
+    alt: A San Jose State player kneels on the ice after a goal as a teammate hugs him and another skates in with arms spread wide.
+    caption: San Jose State, February 2025.
+    confirm: Same night as photos 17 and 18 by capture date (1 February 2025); Santa Clara game?
 
   - row: upright
     id: 22
