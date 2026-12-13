@@ -42,7 +42,7 @@ layout: base.njk
   {%- if g.assignments %}
   <section class="close" id="assignments" aria-labelledby="assign-h">
     <h2 id="assign-h">{{ g.assignments }}</h2>
-    <p class="mail-line"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p class="mail-line"><a href="mailto:{{ site.email }}" data-goatcounter-click="email-{{ g.slug }}">{{ site.email }}</a></p>
   </section>
   {%- endif %}
 </div>

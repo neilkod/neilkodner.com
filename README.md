@@ -88,6 +88,13 @@ several widths. Later builds reuse them.
 | `eleventy.config.js` | Image sizes, Open Graph images, GPS check |
 | `.github/workflows/deploy.yml` | Build and deploy on push to `main` |
 
+## Analytics
+
+Visits are counted by [GoatCounter](https://neilkodner.goatcounter.com) without cookies. Clicks on
+the email links appear there as `email-home`, `email-hockey`, `email-about` and `email-contact`.
+The script is in `src/_includes/base.njk`; visits to the local dev server are ignored. To leave out
+your own visits, open `https://neilkodner.com/#toggle-goatcounter` once in each browser you use.
+
 ## Deployment
 
 In the repository's Settings → Pages, Source must be set to **GitHub Actions**. Each push to

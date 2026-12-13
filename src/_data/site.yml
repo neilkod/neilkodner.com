@@ -5,6 +5,7 @@ location: Los Gatos, California
 email: nkodner@gmail.com
 description: Neil Kodner is a photographer in Los Gatos, California. Hockey, street photography, and the cities he passes through.
 linkedin: https://www.linkedin.com/in/neilkodner
+goatcounter: https://neilkodner.goatcounter.com/count   # visit counts
 nav:
   - { title: Hockey, url: /hockey/ }
   - { title: Street, url: /street/ }
