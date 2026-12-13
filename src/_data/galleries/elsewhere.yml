@@ -27,6 +27,16 @@ plates:
     alt: Waves break over dark rocks in the foreground, with the red Golden Gate Bridge and a brick fort beneath its arch against a pale pink and blue sky.
     caption: Golden Gate Bridge, San Francisco.
     date: March 2026
+  - id: 12
+    file: elsewhere/r0001489.jpg
+    alt: Half Dome rises over a deep valley under broken clouds, with a person sitting small on a ledge between two pines at left.
+    caption: Half Dome, Yosemite.
+    date: October 2026
+  - id: 13
+    file: elsewhere/r0001597.jpg
+    alt: El Capitan's pale granite wall above autumn trees and a still, rock-strewn river.
+    caption: El Capitan, Yosemite.
+    date: October 2026
   - id: 4
     file: elsewhere/dsc08111.jpg
     alt: A double-crested cormorant spreads its wings to dry on a branch over brown water.
@@ -45,6 +55,16 @@ plates:
     file: elsewhere/l1000106.jpg
     alt: Sea foam on wet sand catches the last of the sunset light.
     date: December 2025
+  - id: 14
+    file: elsewhere/dsc06454.jpg
+    alt: El Capitan at left and dark cliffs at right frame a shallow river, with a weathered fallen tree trunk in the foreground.
+    caption: El Capitan, Yosemite.
+    date: October 2026
+  - id: 15
+    file: elsewhere/r0001463.jpg
+    alt: The tops of the Golden Gate Bridge's towers stand above a sea of fog, with the San Francisco skyline in silhouette behind.
+    caption: Golden Gate Bridge, San Francisco.
+    date: October 2026
   - id: 8
     file: elsewhere/l1000347.jpg
     alt: The pilings of a pier silhouetted against an orange sunset, reflected on wet sand.
