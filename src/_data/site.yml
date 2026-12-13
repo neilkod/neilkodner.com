@@ -8,5 +8,6 @@ linkedin: https://www.linkedin.com/in/neilkodner
 nav:
   - { title: Hockey, url: /hockey/ }
   - { title: Street, url: /street/ }
+  - { title: Elsewhere, url: /elsewhere/ }
   - { title: About, url: /about/ }
   - { title: Contact, url: /contact/ }
