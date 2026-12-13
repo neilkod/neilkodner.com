@@ -32,8 +32,11 @@ It writes masters to `src/photos/<gallery>/` (3000 px long edge, sRGB, no locati
 prints JSON: `nextId`, what was `added` (with a `preview` path for each), and what was `skipped`.
 The exports stay where they are. `--only a.jpg,b.jpg` limits it to some of them.
 
-- `sameName`: compare the export with the existing photo. A newer export of the same frame:
-  ask, then rerun with `--only <name> --replace <name>`. A different photo: ask Neil to rename the export.
+- `sameName`: the file name is already on the site, in any gallery, so it was not added.
+  - `looksSame: true`: a duplicate. Leave it out and say so; don't ask. Only if Neil asked to
+    update that photo, rerun with `--only <name> --replace <name>` (same gallery only).
+  - `looksSame: false`: probably a different photo, since camera numbering repeats, or a new
+    crop. Look at both, then ask Neil to rename the export or confirm it is a replacement.
 - `lookalikes`: look at both. If it is the same picture, ask before adding it again, and
   delete the new master if he says no.
 - `small: true`: say the export is under 2000 px and may look soft.

@@ -105,8 +105,13 @@ for (const name of usable.filter((f) => !only.length || only.includes(f))) {
     if (!base) throw new Error("the file name has no letters or numbers");
     const hash = await dhash(src);
     const replacing = replace.includes(name);
-    if (fs.existsSync(out) && !replacing) {
-      skipped.push({ export: name, why: `${out} already exists`, sameName: true });
+    // Same file name anywhere on the site: never added again. looksSame says
+    // whether it is also the same picture (camera numbering repeats over time).
+    const sameName = known.filter((k) => path.parse(k.file).name.toLowerCase() === base);
+    const clash = sameName.find((k) => !(replacing && k.file === `${gallery}/${base}.jpg`));
+    if (clash) {
+      const looksSame = distance(clash.hash, hash) <= 6;
+      skipped.push({ export: name, why: `already on the site as ${clash.file}`, sameName: true, looksSame });
       continue;
     }
     const lookalikes = known
