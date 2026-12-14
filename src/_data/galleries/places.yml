@@ -1,6 +1,6 @@
 # Places: landscapes, travel, landmarks and drone photos.
 # To reorder, move a whole block. Photos sit side by side in rows on wider screens.
-# id:      the photo's link, such as /places/#12. Never renumber. Next unused id: 20.
+# id:      the photo's link, such as /places/#12. Never renumber. Next unused id: 26.
 # caption: optional, the subject or place. Leave it out when it adds nothing.
 # date:    capture date from the original file. Not shown on the site.
 # alt:     describes the picture. Required, never shown.
@@ -29,21 +29,31 @@ plates:
     alt: El Capitan's pale granite wall above autumn trees and a still, rock-strewn river.
     caption: El Capitan, Yosemite.
     date: October 2026
-  - id: 19
-    file: places/dsc09829.jpg
-    alt: Black and white. The Public Market Center sign and clock above wet cobblestones.
-    caption: Pike Place Market, Seattle.
-    date: April 2026
+  - id: 20
+    file: places/dji_20260607121910_0084_d.jpg
+    alt: A long red and black cargo ship lies on calm water in front of the San Francisco skyline and the Bay Bridge, seen from the air.
+    caption: San Francisco Bay.
+    date: June 2026
   - id: 10
     file: places/dsc09339.jpg
     alt: Waves break over dark rocks in the foreground, with the red Golden Gate Bridge and a brick fort beneath its arch against a pale pink and blue sky.
     caption: Golden Gate Bridge, San Francisco.
     date: March 2026
-  - id: 7
-    file: places/l1000106.jpg
-    alt: Sea foam on wet sand catches the last of the sunset light.
-    caption: Avila Beach, California.
-    date: December 2025
+  - id: 22
+    file: places/l1000489.jpg
+    alt: A 7 train rounds a curve on elevated tracks toward the camera, with graffiti on a brick building and the Manhattan skyline in haze.
+    caption: 7 train, Queens, New York.
+    date: August 2024
+  - id: 25
+    file: places/r0000906.jpg
+    alt: The sun rises over the Seattle skyline, laying a gold path across dark water as a gull flies past.
+    caption: Seattle.
+    date: September 2026
+  - id: 21
+    file: places/dsc09760.jpg
+    alt: Lower Manhattan lit up at night, with the Brooklyn Bridge at left and car lights along the waterfront road.
+    caption: Lower Manhattan, New York.
+    date: March 2024
   - id: 18
     file: places/l1011672.jpg
     alt: The Chicago Theatre's vertical sign glows at night above a manhole cover in the street.
@@ -59,6 +69,16 @@ plates:
     alt: The Golden Gate Bridge seen through a chain-link fence hung with padlocks at dusk.
     caption: Golden Gate Bridge, San Francisco.
     date: March 2026
+  - id: 24
+    file: places/l1001127.jpg
+    alt: A swing ride turns against a cloudy blue sky, seen through pink flowers and long grass.
+    caption: Santa Cruz Beach Boardwalk.
+    date: August 2024
+  - id: 23
+    file: places/l1000342.jpg
+    alt: Red neon signs reading Public Market and Farmers Market glow at night and reflect in the windshield of a parked car.
+    caption: Pike Place Market, Seattle.
+    date: August 2024
   - id: 9
     file: places/dji_20260427193101_0006_d.jpg
     alt: Two tennis courts seen from directly above, blue and green among trees.
@@ -69,6 +89,16 @@ plates:
     alt: Tall purple flower spikes fill the shaded foreground, with the Golden Gate Bridge and a brick fort lit by low sun across the water behind them.
     caption: Golden Gate Bridge, San Francisco.
     date: March 2026
+  - id: 7
+    file: places/l1000106.jpg
+    alt: Sea foam on wet sand catches the last of the sunset light.
+    caption: Avila Beach, California.
+    date: December 2025
+  - id: 19
+    file: places/dsc09829.jpg
+    alt: Black and white. The Public Market Center sign and clock above wet cobblestones.
+    caption: Pike Place Market, Seattle.
+    date: April 2026
   - id: 17
     file: places/l1011730.jpg
     alt: The red Wrigley Field marquee seen through red petunias in the foreground.

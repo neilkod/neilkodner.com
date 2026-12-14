@@ -9,6 +9,17 @@ title: Flight
 standfirst: Air shows and birds.
 
 plates:
+  - id: 6
+    file: flight/dsc02722.jpg
+    alt: An F-22 Raptor banks hard against a blue sky, vapor spilling over its wings and its engines glowing.
+    caption: F-22 Raptor.
+    date: October 2024
+    confirm: Air show.
+  - id: 7
+    file: flight/dsc06508.jpg
+    alt: An American avocet lands on shallow water with both wings spread, its reflection below.
+    caption: American avocet.
+    date: February 2026
   - id: 1
     file: flight/dsc01346.jpg
     alt: Four USAF Thunderbirds F-16s fly in tight diamond formation, trailing smoke.
@@ -19,6 +30,41 @@ plates:
     alt: A double-crested cormorant spreads its wings to dry on a branch over brown water.
     caption: Cormorant.
     date: February 2026
+  - id: 8
+    file: flight/dsc01633.jpg
+    alt: Nine jets fly in a V formation through a gray sky, trailing green, white and red smoke.
+    caption: Frecce Tricolori.
+    date: July 2024
+    confirm: Air show.
+  - id: 13
+    file: flight/dsc03953.jpg
+    alt: A Blue Angels jet turns steeply, vapor streaming off its wings and wingtips.
+    caption: Blue Angels.
+    date: October 2024
+    confirm: Air show.
+  - id: 9
+    file: flight/dsc00396.jpg
+    alt: A pigeon in flight with its wings raised, green and purple feathers shining on its neck.
+    caption: Pigeon.
+    date: June 2024
+  - id: 12
+    file: flight/dsc08382.jpg
+    alt: A dark blue F4U Corsair, number 115, banks past with its propeller blurred.
+    caption: F4U Corsair.
+    date: March 2025
+    confirm: Air show.
+  - id: 10
+    file: flight/dsc01041.jpg
+    alt: Four USAF Thunderbirds F-16s fly in a close diamond, seen from below with their wings nearly overlapping.
+    caption: USAF Thunderbirds.
+    date: July 2024
+    confirm: Air show.
+  - id: 11
+    file: flight/dsc07214.jpg
+    alt: A yellowlegs hovers above still water with its bright yellow legs hanging down, its reflection below.
+    caption: Yellowlegs.
+    date: February 2026
+    confirm: Greater or lesser.
   - id: 3
     file: flight/dsc01583.jpg
     alt: Five Thunderbirds jets climb in formation against a blue sky, smoke trails behind them.
@@ -28,6 +74,12 @@ plates:
     file: flight/dsc08948.jpg
     alt: A duck on a concrete ledge shakes water from its bill, droplets in the air.
     date: February 2026
+  - id: 14
+    file: flight/dsc09196.jpg
+    alt: Blue Angels jet number 3 climbs across a cloudy blue sky, trailing a line of smoke.
+    caption: Blue Angels.
+    date: March 2025
+    confirm: Air show.
   - id: 2
     file: flight/dsc00933.jpg
     alt: Two pilots in an open-canopy jet give a wave before taxiing.
