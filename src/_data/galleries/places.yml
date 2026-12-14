@@ -1,6 +1,6 @@
 # Places: landscapes, travel, landmarks and drone photos.
 # To reorder, move a whole block. Photos sit side by side in rows on wider screens.
-# id:      the photo's link, such as /places/#12. Never renumber. Next unused id: 27.
+# id:      the photo's link, such as /places/#12. Never renumber. Next unused id: 28.
 # caption: optional, the subject or place. Leave it out when it adds nothing.
 # date:    capture date from the original file. Not shown on the site.
 # alt:     describes the picture. Required, never shown.
@@ -69,6 +69,11 @@ plates:
     alt: The Chicago Theatre's vertical sign glows at night above a manhole cover in the street.
     caption: State Street, Chicago.
     date: July 2025
+  - id: 27
+    file: places/dscf1462.jpg
+    alt: Black and white. The Brooklyn Bridge lit up at night over dark water, framed by a blurred chain-link fence close to the camera.
+    caption: Brooklyn Bridge, New York.
+    date: May 2024
   - id: 11
     file: places/dsc09434.jpg
     alt: Tall purple flower spikes fill the shaded foreground, with the Golden Gate Bridge and a brick fort lit by low sun across the water behind them.
