@@ -42,6 +42,13 @@ plates:
     caption: Ferry, Seattle.
     date: April 2026
 
+  - row: wide
+    id: 14
+    file: street/l1000173.jpg
+    alt: Black and white. A subway train blurs across a steel bridge at night as a lone figure walks the path above it.
+    caption: Williamsburg Bridge, New York.
+    date: March 2025
+
   - row: upright
     id: 4
     file: street/l1000716.jpg
