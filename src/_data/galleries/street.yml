@@ -84,6 +84,13 @@ plates:
     date: August 2024
 
   - row: wide
+    id: 15
+    file: street/l1001365.jpg
+    alt: Black and white. A security guard in an A's cap stands alone behind metal barricades in a concrete stadium passage, one gloved hand on the rail.
+    caption: Oakland Coliseum.
+    date: August 2024
+
+  - row: wide
     id: 12
     file: street/l1000247.jpg
     alt: A silhouetted figure with arms outstretched stands among glowing red geometric sculptures at night.
